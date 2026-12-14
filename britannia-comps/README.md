@@ -21,18 +21,6 @@ An Excel-based relative valuation of **Britannia Industries Ltd** (NSE: BRITANNI
 
 **Read-out:** Britannia trades at a modest discount to peers on EV/EBITDA and a wider one on P/E, so the peer-implied value sits above the current price. Because only six peers are used, the 25th–75th percentile range is wide and the median is sensitive to one or two names. Treat the result as a relative-valuation cross-check, not a price target.
 
----
-
-## Screenshots
-
-![Summary and football field](docs/screenshots/summary.png)
-
-![Multiples](docs/screenshots/multiples.png)
-
-![Valuation](docs/screenshots/valuation.png)
-
----
-
 ## Methodology
 
 | Step | What was done | Sheet |
