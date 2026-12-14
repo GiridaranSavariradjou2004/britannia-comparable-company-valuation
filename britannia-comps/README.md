@@ -126,23 +126,6 @@ A sensitivity table on the `Valuation` sheet shows implied share price across EV
 3. Adjust the method weights and the premium/(discount) inputs on `Valuation`.
 4. Everything, including the football-field chart on `Summary`, recalculates automatically.
 
----
-
-## Limitations
-
-- **Data quality:** inputs come from public aggregators (Screener, ValueResearch, StockAnalysis, Finology) and company results coverage, not a Bloomberg or CapIQ feed. Several inputs are derived or estimated (for example D&A, and some EBITDA/EBIT margins). Verify against filings before relying on the output.
-- **Small peer set:** with n = 6, the percentile range is wide and the median is sensitive to one or two names. Marico and Dabur are staples/personal-care-led rather than pure food, and Bikaji and Mrs Bectors are small caps.
-- **Trailing basis only:** no forward multiples are used. Britannia's latest quarter showed margin compression, so TTM EBITDA may not reflect the current run-rate.
-- **Net debt:** uses reported borrowings and cash only. Liquid investments held outside "cash" would raise Britannia's equity value modestly. No consistent adjustment is made for leases, minority interest or other income.
-- **Price dates:** Tata Consumer and Mrs Bectors prices are from a Screener snapshot with no displayed date (marked "verify" in `Market Data`).
-- **Relative, not intrinsic:** this shows how the market prices similar companies, not whether those prices are right. If the whole sector is richly valued, a comps approach inherits that.
-
----
-
-## Relationship to the DCF (Project 2)
-
-My separate DCF valuation of Britannia gives a much lower value (~₹2,152 per share). The two methods answer different questions: the DCF values the cash flows under explicit growth and discount-rate assumptions, while comps show how the market currently prices similar companies. A large gap between them indicates that Indian packaged-food stocks trade at rich multiples relative to a conservative intrinsic-value estimate.
-
 ## Data sources
 
 Screener.in · ValueResearch · StockAnalysis · Finology · roic.ai · Rupeezy · company results releases and NSE filings. Full source, date and basis (Reported / Derived / Estimate) for each input is in the `Sources & Notes` sheet.
